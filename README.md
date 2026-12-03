@@ -136,16 +136,15 @@ A curated list of the best open-source autonomous HR AI agents, employee policy 
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI in HR market is estimated at **$5.3 billion to $9.5 billion in 2026** (up from ~$4.0B–$8.1B in 2025, growing at a 15%–26% CAGR), driven by enterprise adoption of autonomous agents for recruiting, onboarding, compliance, and employee support. The sector is **moderately fragmented**: while core Human Capital Management (HCM) and CRM giants (e.g., Workday, SAP, Salesforce) concentrate foundational employee data, the autonomous agent application layer remains highly fragmented across specialized startups and point-solution vendors.
 
-* [Deel AI Agents](https://deel.com) - Autonomous workforce and global compliance AI agents automating international hiring, payroll checks, visa guidance, labor law research, and HR operations across 150+ countries.
-
-* [Salesforce Agentforce](https://salesforce.com) - Autonomous enterprise AI agent platform enabling organizations to build and deploy HR, employee service, and recruiting agents integrated with Salesforce Data Cloud and Slack.
-
-* [CrewAI Enterprise](https://crewai.com) - Managed cloud control plane for CrewAI offering visual agent studio builders, RBAC, agent tracing, and one-click enterprise deployment for HR and operations teams.
-
-* [Lindy (Lindy.ai)](https://lindy.ai) - No-code AI agent platform empowering People Ops teams to deploy autonomous "Lindies" for candidate outreach, interview scheduling, onboarding tasks, and inbox triage.
-
-* [Sierra AI](https://sierra.ai) - Conversational enterprise AI agent platform engineered for empathetic, policy-compliant, brand-aligned voice and chat resolution across customer and employee workflows.
-
-* [Decagon](https://decagon.ai) - Enterprise generative AI support agent platform featuring Agent Operating Procedures (AOPs), omnichannel resolution, and automated ticket deflection analytics.
+| Platform | Description | Company Size (Valuation / Revenue) | Starting Pricing | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| [Salesforce Agentforce](https://salesforce.com) | Autonomous enterprise AI agent platform enabling organizations to build and deploy HR, employee service, and recruiting agents integrated with Salesforce Data Cloud and Slack. | ~$158B–$184B Market Cap (~$41.5B–$43.9B Revenue) | $2/conversation or $500 per 100k Flex Credits (~$0.10/action); employee add-ons from $5/user/mo | Free Developer Edition & Salesforce Foundations ($0 for existing customers to test Builder; no self-serve production trial) |
+| [Sierra AI](https://sierra.ai) | Conversational enterprise AI agent platform engineered for empathetic, policy-compliant, brand-aligned voice and chat resolution across customer and employee workflows. | $30B Valuation ($400M+ ARR) | Outcome-based enterprise contracts (charged per resolved conversation; $0 if escalated/unresolved) | No free tier or self-serve free trial (enterprise sales discovery & custom demo only) |
+| [Deel AI Agents](https://deel.com) | Autonomous workforce and global compliance AI agents automating international hiring, payroll checks, visa guidance, labor law research, and HR operations across 150+ countries. | $17.3B Valuation ($1.5B+ ARR) | Contractor Management from $49/active contract/mo; EOR from $599+/employee/mo | Free HRIS tier for basic HR record-keeping; no free trial for paid EOR/Payroll services (demo only) |
+| [Decagon](https://decagon.ai) | Enterprise generative AI support agent platform featuring Agent Operating Procedures (AOPs), omnichannel resolution, and automated ticket deflection analytics. | $4.5B Valuation ($100M+ ARR) | Enterprise contracts starting ~$105,000/yr (~$50,000 base platform fee + per-conversation/resolution usage) | No free tier or self-serve sandbox (formal sales discovery & custom demo only) |
+| [CrewAI Enterprise](https://crewai.com) | Managed cloud control plane for CrewAI offering visual agent studio builders, RBAC, agent tracing, and one-click enterprise deployment for HR and operations teams. | ~$100M–$120M Valuation (~$2.4M–$3.2M ARR) | Professional tier from $25–$99/mo; Enterprise from ~$60,000/yr | Free-forever open-source framework (MIT) + Free Hosted tier with ~50–100 workflow executions/mo |
+| [Lindy (Lindy.ai)](https://lindy.ai) | No-code AI agent platform empowering People Ops teams to deploy autonomous "Lindies" for candidate outreach, interview scheduling, onboarding tasks, and inbox triage. | ~$5M–$5.2M ARR ($50M–$54M Funding) | Starts at $29.99/user/mo (Plus tier, 3,000 credits/mo) | 7-day free trial with $50 in free credits (no credit card required; no permanent free plan) |
